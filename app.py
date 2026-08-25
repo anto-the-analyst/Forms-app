@@ -956,7 +956,7 @@ with main_column:
         with st.container(border=True):
             st.markdown('<span class="declaration-marker"></span>', unsafe_allow_html=True)
             st.checkbox(
-                "I confirm that the staff, facet, family-member and donor-code details entered above are correct. *",
+                "I confirm that the staff, facet, family-member and donor-code details entered above are correct.I am voluntarily giving the above information *",
                 key="declaration",
             )
 
